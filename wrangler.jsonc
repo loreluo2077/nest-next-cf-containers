@@ -40,7 +40,5 @@
       "new_sqlite_classes": ["APIContainer", "WebContainer"]
     }
   ],
-  "services": [
-    { "binding": "CUSTOM_CF_WORKER", "service": "fetch-json" } // https://developers.cloudflare.com/workers/runtime-apis/fetch/
-  ]
+ 
 }
